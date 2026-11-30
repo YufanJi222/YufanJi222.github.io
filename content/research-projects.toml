@@ -1,0 +1,67 @@
+type = "card"
+title = "Research"
+description = "Methodological research in causal machine learning and dynamic systems, and applied research in electricity markets, infrastructure resilience, and sustainability."
+
+[[items]]
+category = "Methodological Research"
+title = "Uncertainty-Aware Causal Machine Learning"
+subtitle = "Published research"
+content = """
+Developing uncertainty-aware causal machine learning frameworks for heterogeneous treatment-effect estimation and decision optimization. This research jointly considers estimation accuracy and uncertainty to support reliable, risk-aware treatment assignment.
+
+**Related publication:** [Robust Treatment Assignment with Uncertainty-Aware Causal Forests: Joint Optimization of Accuracy and Estimation Uncertainty](https://doi.org/10.1016/j.eswa.2025.130578), *Expert Systems with Applications*.
+"""
+tags = ["Causal forests", "Heterogeneous treatment effects", "Uncertainty quantification", "Decision optimization"]
+
+[[items]]
+category = "Methodological Research"
+title = "Dynamic Causal Discovery"
+subtitle = "Ongoing research"
+content = """
+Investigating time-varying causal relationships in complex dynamic systems. This research focuses on identifying evolving causal structures, detecting topology transitions, and evaluating the capabilities and limitations of existing dynamic causal discovery methods.
+"""
+tags = ["Dynamic causal discovery", "Time-varying causal structures", "Topology transitions", "Method evaluation"]
+
+[[items]]
+category = "Methodological Research"
+title = "Causal Graph-Informed Electricity Price Forecasting"
+subtitle = "Manuscript under review"
+content = """
+Developing interpretable deep learning frameworks that integrate causal graph representations with temporal convolutional networks for electricity price forecasting. The objective is to improve predictive accuracy while providing insights into temporal dependencies and underlying market drivers.
+"""
+tags = ["Causal graphs", "Temporal convolutional networks", "Time-series forecasting", "Interpretable deep learning"]
+
+[[items]]
+category = "Applied Research"
+title = "AI Data Centers and Power Grid Resilience"
+subtitle = "Ongoing research"
+content = """
+Investigating the implications of data-center development for electricity infrastructure and power grid reliability. This research integrates geospatial infrastructure data, power outage records, weather information, and socioeconomic characteristics using panel data econometrics and causal inference.
+"""
+tags = ["Geospatial data integration", "Panel data econometrics", "Causal inference", "Grid resilience"]
+
+[[items]]
+category = "Applied Research"
+title = "Electricity Markets and Consumer Welfare"
+subtitle = "Published research"
+content = """
+Examining retail electricity pricing, renewable energy premiums, supplier behavior, and consumer welfare in deregulated electricity markets. This research combines large-scale electricity contract data, econometric methods, and explainable machine learning to inform energy market design and public policy.
+
+**Related publications:**
+
+- [An explainable machine learning analysis of retail renewable premiums](https://doi.org/10.1016/j.eneco.2026.109554), *Energy Economics*.
+- [Public Management of Deregulated Systems: Challenges and Opportunities in the Public Management of Retail Energy Markets](https://doi.org/10.1111/puar.70210), *Public Administration Review*.
+- [Efficiency and Consumer Welfare Under Retail Electricity Deregulation: Analysis of Ohio's Retail Choice Markets](https://doi.org/10.1002/jci3.12031), *Journal of Critical Infrastructure Policy*.
+"""
+tags = ["Econometrics", "Explainable machine learning", "Retail electricity markets", "Consumer welfare"]
+
+[[items]]
+category = "Applied Research"
+title = "Solar Energy Adoption and Sustainability"
+subtitle = "Ongoing research"
+content = """
+Investigating the spatial distribution of distributed solar energy resources through geospatial data integration and solar panel identification. This research supports the assessment of renewable energy adoption, infrastructure development, and sustainability planning.
+
+**Related funding:** [OSU Sustainability Institute Student Grant](https://si.osu.edu/news/sustainability-institute-announces-2025-student-grant-award-winners).
+"""
+tags = ["Geospatial data integration", "Solar panel identification", "Renewable energy adoption", "Sustainability planning"]

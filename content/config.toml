@@ -2,7 +2,7 @@
 title = "Yufan Ji"
 description = "Personal website of Yufan Ji, a PhD researcher at The Ohio State University working on machine learning, causal inference, and energy systems."
 favicon = "/favicon.svg"
-last_updated = "July 20, 2026"
+last_updated = "November 30, 2026"
 
 [author]
 name = "Yufan Ji"
@@ -47,6 +47,12 @@ title = "Publications"
 type = "page"
 target = "publications"
 href = "/publications"
+
+[[navigation]]
+title = "Research"
+type = "page"
+target = "research-projects"
+href = "/research-projects"
 
 [[navigation]]
 title = "Awards"
