@@ -3,17 +3,17 @@ title = "Awards & Honors"
 description = "Recognition for research, communication, service, and leadership."
 
 [[items]]
-title = "Graduate Student Travel Award"
-subtitle = "The Ohio State University College of Engineering"
-date = "2026"
-content = "$1,000 travel award supporting scholarly presentation and professional development."
-
-[[items]]
 title = "Christine Mirzayan Science & Technology Policy Graduate Fellowship"
 subtitle = "National Academies of Sciences, Engineering, and Medicine"
 date = "2026"
 link = "https://www.nationalacademies.org/our-work/the-christine-mirzayan-science--technology-policy-graduate-fellowship-program"
-content = "Selected for a 12-week science and technology policy fellowship in Washington, D.C., from August to November 2026."
+content = "Completed the fellowship in Washington, D.C., from August 31 to November 20, 2026, contributing to science and technology policy research and supporting expert workshops."
+
+[[items]]
+title = "Graduate Student Travel Award"
+subtitle = "The Ohio State University College of Engineering"
+date = "2026"
+content = "$1,000 travel award supporting scholarly presentation and professional development."
 
 [[items]]
 title = "Best Communication Award"
